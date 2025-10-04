@@ -1,0 +1,148 @@
+---
+---
+
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-content fade-in">
+      <div class="newsletter-text">
+        <h2>Stay Ahead of the Curve</h2>
+        <p>Join over 50,000 professionals who get our weekly insights delivered straight to their inbox.</p>
+      </div>
+      
+      <form class="newsletter-form" id="newsletterForm">
+        <div class="form-group">
+          <input 
+            type="email" 
+            placeholder="Enter your email address"
+            class="newsletter-input"
+            required
+          />
+          <button type="submit" class="btn btn-primary newsletter-btn">
+            Subscribe Now
+          </button>
+        </div>
+        <p class="newsletter-disclaimer">
+          No spam, ever. Unsubscribe anytime with just one click.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+  .newsletter {
+    padding: 80px 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .newsletter-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .newsletter-text {
+    margin-bottom: 40px;
+  }
+
+  .newsletter-text h2 {
+    color: white;
+    margin-bottom: 16px;
+  }
+
+  .newsletter-text p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .form-group {
+    display: flex;
+    gap: 16px;
+    max-width: 500px;
+    margin: 0 auto 16px auto;
+    flex-wrap: wrap;
+  }
+
+  .newsletter-input {
+    flex: 1;
+    padding: 16px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    min-width: 280px;
+  }
+
+  .newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .newsletter-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .newsletter-btn {
+    padding: 16px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .newsletter-disclaimer {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 768px) {
+    .form-group {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .newsletter-input {
+      min-width: auto;
+    }
+
+    .newsletter-btn {
+      align-self: center;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('newsletterForm');
+    const input = form?.querySelector('.newsletter-input');
+    const button = form?.querySelector('.newsletter-btn');
+
+    if (form && input && button) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Simulate form submission
+        const originalText = button.textContent;
+        button.textContent = 'Subscribing...';
+        button.disabled = true;
+        
+        setTimeout(() => {
+          button.textContent = '✓ Subscribed!';
+          input.value = '';
+          
+          setTimeout(() => {
+            button.textContent = originalText;
+            button.disabled = false;
+          }, 2000);
+        }, 1500);
+      });
+    }
+  });
+</script>

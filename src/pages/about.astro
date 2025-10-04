@@ -1,0 +1,320 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="About - BlogCraft" description="Learn about our mission to help creators and businesses build amazing content that converts">
+  <Header />
+  
+  <main class="about-page">
+    <section class="about-hero">
+      <div class="container">
+        <div class="about-hero-content fade-in">
+          <h1>About BlogCraft</h1>
+          <p>We're on a mission to help creators and businesses build amazing content that converts and engages their audience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-content">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text fade-in">
+            <h2>Our Story</h2>
+            <p>
+              Founded in 2020, BlogCraft emerged from a simple observation: great content drives great results. 
+              We noticed that while many businesses understood the importance of content marketing, they struggled 
+              to create content that truly resonated with their audience and drove meaningful conversions.
+            </p>
+            <p>
+              Our team of content strategists, designers, and marketers came together with one goal: to democratize 
+              access to high-quality content insights and strategies that previously only the biggest brands could afford.
+            </p>
+            <p>
+              Today, we're proud to serve over 50,000 creators, entrepreneurs, and businesses worldwide, helping 
+              them craft content that not only tells their story but drives real business results.
+            </p>
+          </div>
+          
+          <div class="about-image fade-in">
+            <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Our team working together" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-section">
+      <div class="container">
+        <div class="mission-content fade-in">
+          <h2>Our Mission</h2>
+          <p class="mission-statement">
+            To empower creators and businesses with the knowledge, tools, and strategies they need to build 
+            content that converts, engages, and drives sustainable growth.
+          </p>
+          
+          <div class="values-grid">
+            <div class="value-card">
+              <div class="value-icon">📚</div>
+              <h3>Educational</h3>
+              <p>We believe in sharing knowledge freely and helping others learn and grow through our content.</p>
+            </div>
+            
+            <div class="value-card">
+              <div class="value-icon">🎯</div>
+              <h3>Results-Focused</h3>
+              <p>Every strategy we share is tested, proven, and designed to drive measurable business results.</p>
+            </div>
+            
+            <div class="value-card">
+              <div class="value-icon">🤝</div>
+              <h3>Community-Driven</h3>
+              <p>We build our content based on what our community needs and wants to learn about most.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section">
+      <div class="container">
+        <div class="team-header fade-in">
+          <h2>Meet Our Team</h2>
+          <p>The passionate individuals behind BlogCraft's success</p>
+        </div>
+        
+        <div class="team-grid fade-in">
+          <div class="team-card">
+            <img src="https://images.pexels.com/photos/3796217/pexels-photo-3796217.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sarah Johnson" />
+            <h3>Sarah Johnson</h3>
+            <p class="role">Founder & CEO</p>
+            <p class="bio">Former content director at Fortune 500 companies with over 10 years of experience in content strategy.</p>
+          </div>
+          
+          <div class="team-card">
+            <img src="https://images.pexels.com/photos/3777943/pexels-photo-3777943.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Mike Chen" />
+            <h3>Mike Chen</h3>
+            <p class="role">Head of Design</p>
+            <p class="bio">Award-winning designer specializing in conversion-focused user experiences and brand identity.</p>
+          </div>
+          
+          <div class="team-card">
+            <img src="https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Emma Davis" />
+            <h3>Emma Davis</h3>
+            <p class="role">Content Strategist</p>
+            <p class="bio">Data-driven content strategist with expertise in SEO, social media, and performance marketing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</Layout>
+
+<style>
+  .about-page {
+    padding-top: 80px;
+    min-height: 100vh;
+  }
+
+  .about-hero {
+    padding: 80px 0 60px 0;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+  }
+
+  .about-hero-content h1 {
+    color: white;
+    margin-bottom: 16px;
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+
+  .about-hero-content p {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .about-content {
+    padding: 80px 0;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-text h2 {
+    color: white;
+    margin-bottom: 24px;
+  }
+
+  .about-text p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .about-image {
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+  }
+
+  .about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  .mission-section {
+    padding: 80px 0;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+  }
+
+  .mission-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .mission-content h2 {
+    color: white;
+    margin-bottom: 24px;
+  }
+
+  .mission-statement {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 60px;
+    font-style: italic;
+  }
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+  }
+
+  .value-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .value-card:hover {
+    transform: translateY(-8px);
+  }
+
+  .value-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+  }
+
+  .value-card h3 {
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .value-card p {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+  }
+
+  .team-section {
+    padding: 80px 0;
+  }
+
+  .team-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  .team-header h2 {
+    color: white;
+    margin-bottom: 16px;
+  }
+
+  .team-header p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+  }
+
+  .team-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .team-card:hover {
+    transform: translateY(-8px);
+  }
+
+  .team-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .team-card h3 {
+    color: white;
+    margin-bottom: 8px;
+  }
+
+  .role {
+    color: #3b82f6;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .bio {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 768px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .values-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</Layout>
